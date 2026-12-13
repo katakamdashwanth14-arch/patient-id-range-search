@@ -1,4 +1,4 @@
-public import java.util.*;
+import java.util.*;
 
 public class HospitalPatientBPlusTree {
 
@@ -75,6 +75,4 @@ public class HospitalPatientBPlusTree {
         // Range Search
         hospitalDB.rangeSearch(5005, 5025);
     }
-} {
-    
 }
